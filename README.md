@@ -2,22 +2,22 @@
 
 Repositori publik ini **khusus distribusi berkas rilis resmi VeloxDM** oleh **Lytoos** (kode sumber dan infrastruktur lisensi dikelola secara privat).
 
-## Unduhan Resmi Terbaru (`v1.0.1`)
+## Unduhan Resmi Terbaru (`v1.0.2`)
 
 | Platform / Paket | Berkas | Ukuran | Tautan Langsung |
 | --- | --- | --- | --- |
-| Windows 10 (1803+) / 11 x64 — Installer Setup Wizard Resmi | `VeloxDM-Setup-1.0.1-win-x64.exe` | 54.20 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/VeloxDM-Setup-1.0.1-win-x64.exe) |
-| Linux Debian / Ubuntu / Mint x64 (.deb) | `veloxdm_1.0.1_amd64.deb` | 176.87 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/veloxdm_1.0.1_amd64.deb) |
-| Linux Universal x64 (.tar.gz + install-linux.sh) | `VeloxDM-1.0.1-linux-x64.tar.gz` | 176.82 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/VeloxDM-1.0.1-linux-x64.tar.gz) |
-| Ekstensi Browser Chromium v1.0.6 Sideload (Chrome, Edge, Brave, Opera, Vivaldi) | `VeloxDM-Extension-Chromium-1.0.1.zip` | 57.66 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/VeloxDM-Extension-Chromium-1.0.1.zip) |
-| Ekstensi Browser Chromium v1.0.6 Paket Chrome Web Store (tanpa field key) | `VeloxDM-Extension-ChromeWebStore-1.0.1.zip` | 57.33 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/VeloxDM-Extension-ChromeWebStore-1.0.1.zip) |
-| Ekstensi Browser Mozilla Firefox v1.0.6 (.xpi) | `VeloxDM-Extension-Firefox-1.0.1.xpi` | 57.35 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/VeloxDM-Extension-Firefox-1.0.1.xpi) |
-| GPLv3 Corresponding Source — FFmpeg 9.1 (Windows x64) | `ffmpeg-9.1-source.tar.xz` | 11.98 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/ffmpeg-9.1-source.tar.xz) |
-| GPLv3 Corresponding Source — FFmpeg n9.1-34-g0cad0744d7 (Linux x64) | `ffmpeg-n9.1-34-g0cad0744d7-source.tar.gz` | 17.20 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/ffmpeg-n9.1-34-g0cad0744d7-source.tar.gz) |
-| GPLv3 FFmpeg Exact Build Configuration & Configure Flags | `FFMPEG-BUILD-CONFIG.txt` | 4.54 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/FFMPEG-BUILD-CONFIG.txt) |
+| Windows 10 (1803+) / 11 x64 — Installer Setup Wizard Resmi | `VeloxDM-Setup-1.0.2-win-x64.exe` | 54.21 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/VeloxDM-Setup-1.0.2-win-x64.exe) |
+| Linux Debian / Ubuntu / Mint x64 (.deb) | `veloxdm_1.0.2_amd64.deb` | 176.89 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/veloxdm_1.0.2_amd64.deb) |
+| Linux Universal x64 (.tar.gz + install-linux.sh) | `VeloxDM-1.0.2-linux-x64.tar.gz` | 176.84 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/VeloxDM-1.0.2-linux-x64.tar.gz) |
+| Ekstensi Browser Chromium v1.0.7 Sideload (Chrome, Edge, Brave, Opera, Vivaldi) | `VeloxDM-Extension-Chromium-1.0.2.zip` | 58.10 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/VeloxDM-Extension-Chromium-1.0.2.zip) |
+| Ekstensi Browser Chromium v1.0.7 Paket Chrome Web Store (tanpa field key) | `VeloxDM-Extension-ChromeWebStore-1.0.2.zip` | 57.77 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/VeloxDM-Extension-ChromeWebStore-1.0.2.zip) |
+| Ekstensi Browser Mozilla Firefox v1.0.7 (.xpi) | `VeloxDM-Extension-Firefox-1.0.2.xpi` | 57.79 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/VeloxDM-Extension-Firefox-1.0.2.xpi) |
+| GPLv3 Corresponding Source — FFmpeg 9.1 (Windows x64) | `ffmpeg-9.1-source.tar.xz` | 11.98 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/ffmpeg-9.1-source.tar.xz) |
+| GPLv3 Corresponding Source — FFmpeg n9.1-34-g0cad0744d7 (Linux x64) | `ffmpeg-n9.1-34-g0cad0744d7-source.tar.gz` | 17.20 MB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/ffmpeg-n9.1-34-g0cad0744d7-source.tar.gz) |
+| GPLv3 FFmpeg Exact Build Configuration & Configure Flags | `FFMPEG-BUILD-CONFIG.txt` | 4.54 KB | [Unduh](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/FFMPEG-BUILD-CONFIG.txt) |
 
-- Berkas checksum resmi: [SHA256SUMS.txt](https://github.com/lytoos7/veloxdm/releases/download/v1.0.1/SHA256SUMS.txt)
-- Catatan rilis lengkap & detail keamanan: [GitHub Releases `v1.0.1`](https://github.com/lytoos7/veloxdm/releases/tag/v1.0.1)
+- Berkas checksum resmi: [SHA256SUMS.txt](https://github.com/lytoos7/veloxdm/releases/download/v1.0.2/SHA256SUMS.txt)
+- Catatan rilis lengkap & detail keamanan: [GitHub Releases `v1.0.2`](https://github.com/lytoos7/veloxdm/releases/tag/v1.0.2)
 
 ## Syarat Sistem & Lisensi
 - **Windows:** Windows 10 (versi 1803+) / Windows 11 x64 (.NET 8 Desktop Runtime + Microsoft Edge WebView2).
