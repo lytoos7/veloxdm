@@ -1,3 +1,5 @@
+![VeloxDM, download manager Windows dan Linux, trial gratis 30 hari](https://veloxdm.lytoosstudio.web.id/assets/og-veloxdm.png)
+
 # VeloxDM — Official Public Releases (Lytoos)
 
 Repositori publik ini **khusus distribusi berkas rilis resmi VeloxDM** oleh **Lytoos** (kode sumber dan infrastruktur lisensi dikelola secara privat).
